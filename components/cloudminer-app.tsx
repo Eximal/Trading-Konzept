@@ -195,7 +195,7 @@ export function CloudMinerApp() {
               <Pickaxe className="size-5" aria-hidden="true" />
             </div>
             <div>
-              <p className="text-sm font-black tracking-[0.22em] text-white">CLOUD<span className="text-cyan-300">MINER</span></p>
+              <p className="text-xs font-black tracking-[0.16em] text-white sm:text-sm sm:tracking-[0.22em]">CLOUD<span className="text-cyan-300">MINER</span></p>
               <p className="hidden text-[9px] font-semibold uppercase tracking-[0.28em] text-slate-500 sm:block">Proof of participation</p>
             </div>
           </div>
@@ -206,11 +206,11 @@ export function CloudMinerApp() {
             })}
           </nav>
           <div className="hidden min-w-0 md:block"><UniversalClock /></div>
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <button
               type="button"
               onClick={() => window.dispatchEvent(new Event('jku:request-install'))}
-              className="flex items-center gap-2 rounded-xl border border-cyan-300/25 bg-cyan-300/10 px-2.5 py-2 text-xs font-semibold text-cyan-200 transition hover:border-cyan-300/50 hover:bg-cyan-300/15 sm:px-3"
+              className="flex size-10 shrink-0 items-center justify-center gap-2 rounded-xl border border-cyan-300/25 bg-cyan-300/10 text-xs font-semibold text-cyan-200 transition hover:border-cyan-300/50 hover:bg-cyan-300/15 sm:size-auto sm:px-3 sm:py-2"
               aria-label="CloudMiner installieren"
             >
               <Download className="size-3.5" aria-hidden="true" />
