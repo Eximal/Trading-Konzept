@@ -26,12 +26,26 @@ export const metadata: Metadata = {
     title: 'CloudMiner',
     description:
       'Wallet-connected blockchain participation, on-chain token information, and guided learning tools for the CloudMiner community.',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'CloudMiner, proof of participation',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'CloudMiner',
     description:
       'Wallet-connected blockchain participation, on-chain token information, and guided learning tools for the CloudMiner community.',
+    images: [
+      {
+        url: '/og-image.png',
+        alt: 'CloudMiner, proof of participation',
+      },
+    ],
   },
   generator: 'v0.app',
   icons: {
